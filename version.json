@@ -1,14 +1,11 @@
 {
-  "code": 4,
-  "name": "1.3.0",
-  "sha256": "5abba7c544004cad949d7bd631b2e23a7845b5c2e8fdb642a22727ecc3f8b589",
+  "code": 5,
+  "name": "1.3.1",
+  "sha256": "a81efa9e39f24bba7a0219669249e658d252d7157643483169be0a86ed264fa8",
   "size": 3718855,
   "file": "Suyantrita.apk",
   "notes": [
-    "Pastimes of Śrīla Prabhupāda: one on each screen, always a new one. Choose how you feel, or one of the 26 qualities",
-    "On this day: what he spoke and wrote on this date. Tap Listen to hear his lectures, songs and approved kirtans",
-    "44 books about his life in the Library. Highlight lines, write notes and share quotes as pictures",
-    "Today's goals: choose them in the morning and mark them at night, if you like. A tulasi plant grows with your bhakti",
-    "Dark mode, and your progress comes back on a new phone through your own Google account"
+    "Made with love for Śrīla Prabhupāda: a shorter page about copyright",
+    "Pastimes turn one at a time, smoothly, on every phone"
   ]
 }
