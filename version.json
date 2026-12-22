@@ -1,10 +1,14 @@
 {
-  "code": 2,
-  "name": "1.1.0",
-  "sha256": "7c2de2bec763901c1999a6e91003c4f4aa9032362d930ba519640ab50a3115fc",
-  "size": 970249,
+  "code": 3,
+  "name": "1.2.0",
+  "sha256": "b6cbadd1f2fce4550066cce8d45b81739de7f7cd958552bb707ab87ea5744839",
+  "size": 3447096,
   "file": "Suyantrita.apk",
   "notes": [
-    "The app now updates itself when a new version is out"
+    "Library: Śrīla Prabhupāda's books, lectures, letters and conversations. Download once, read without internet",
+    "Reader: hold a word to see its meaning, time left in the chapter and book, and no notifications while reading",
+    "Focus reading: choose a time to read, and other apps stay closed until it is over",
+    "App limits: choose how long you want to use an app each day. Reading Bhagavad-gita gives more time",
+    "Books open again at the exact line where you stopped"
   ]
 }
